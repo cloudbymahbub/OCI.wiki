@@ -32,12 +32,6 @@ WHO + ACTION + RESOURCE + WHERE
 Allow group Developers to manage instance-family in compartment Development
 
 ###### 🧠 One-line shortcuts
+<img width="404" height="239" alt="image" src="https://github.com/user-attachments/assets/e0260f29-e587-4b49-80b2-59f350661c36" />
 
-Tenancy → Whole cloud account
-Compartment → Folder
-User → Who
-Group → Users together
-Policy → Permission rules
-Policy format → WHO + ACTION + RESOURCE + WHERE
-Actions → Inspect → Read → Use → Manage
-IAM → Identity & Access Management
+
