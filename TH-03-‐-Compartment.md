@@ -28,7 +28,7 @@ Cloud → Tenancy → Compartments → Services
 Description: Example: Compartment for development resources
 Parent Compartment: Select the required parent.
 Click Create
-####### Final Structure
+**Final Structure**
 <img width="253" height="348" alt="image" src="https://github.com/user-attachments/assets/2d1b22b0-f7cf-44ea-ba5e-dfd46a24a54d" />
 
 In short:
