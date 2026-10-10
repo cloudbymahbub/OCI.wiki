@@ -17,14 +17,25 @@ Navigation menu > Identity & Security > Compartments
 Root compartment is the first compartment. When tenancy is created, a root compartment with the same tenancy name is automatically created. In my case **ociconnect(root)** is the root compartment.
 
 <img width="1348" height="588" alt="image" src="https://github.com/user-attachments/assets/5bc6ca70-c269-4daf-941f-ea5f90addd09" />
+
+
 #### Application compartment
+
 Application compartment is the second layer of compartment. It is created to separate each application by its name and for ease of access to services related to a particular application. In my case hub2_compartment is the application compartment inside root compartment.
 
-<img width="1280" height="523" alt="image" src="https://github.com/user-attachments/assets/beab05b8-53fd-4b13-b627-bd50e9c01839" />
+<img width="1333" height="514" alt="image" src="https://github.com/user-attachments/assets/9b7b0df3-b7f2-4f08-8e9d-0fe5e0a67684" />
+
+Child of St_practice12
+
+<img width="1338" height="607" alt="image" src="https://github.com/user-attachments/assets/cbb6fd6c-124f-4f9c-bdc3-6ebcf0d95aa8" />
+
 
 ##### Service compartment
 Service compartment is the third layer of compartment. It is created to separate different services for an application based on the service type. In my case hub_compute_and_storage_compartment and hub_network_compartment are service compartments inside application compartment.
-<img width="1358" height="604" alt="image" src="https://github.com/user-attachments/assets/fc56da61-785f-4014-b5e1-0a9c766ea1b0" />
+<img width="1347" height="610" alt="image" src="https://github.com/user-attachments/assets/c18b6160-532e-4719-a870-353ad7a91fe1" />
+
+<img width="1338" height="605" alt="image" src="https://github.com/user-attachments/assets/35ded892-77c1-4814-a9dd-bf865a56c690" />
+
 
 
 
