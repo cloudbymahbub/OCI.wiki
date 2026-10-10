@@ -24,7 +24,8 @@ Navigation menu > Identity and security > Domains > Default (Current domain) > U
 
 <img width="1312" height="308" alt="image" src="https://github.com/user-attachments/assets/6ee2c571-2f0e-46d2-85a5-07676994d8e1" />
 
-<img width="1356" height="533" alt="image" src="https://github.com/user-attachments/assets/94316f46-8c55-45cf-ab40-ee8d5445f824" />
+<img width="1329" height="263" alt="image" src="https://github.com/user-attachments/assets/9487acb1-5483-42d8-89e9-4d8d585b6f77" />
+
 
 #### Assign user to group
 From home page navigate to
@@ -34,19 +35,22 @@ Navigation menu > Identity and security > Domains > Default (Current domain) > U
 Click on the username (email address) to assign to a group
 <img width="1348" height="505" alt="image" src="https://github.com/user-attachments/assets/94668aed-b771-4779-bf57-aeebbdfb97dd" />
 
-<img width="1123" height="315" alt="image" src="https://github.com/user-attachments/assets/8662c5e8-f126-4bb1-ad7f-416add7f9092" />
+<img width="1362" height="305" alt="image" src="https://github.com/user-attachments/assets/32c99f21-9f12-4f3a-92e9-80275f812d29" />
+
 
 Select group name and click Assign user
 
 Assign user to group
-<img width="1046" height="170" alt="image" src="https://github.com/user-attachments/assets/c56ae696-e683-4673-a5d1-4faff71151b6" />
+<img width="1361" height="628" alt="image" src="https://github.com/user-attachments/assets/0510d42f-a954-44f3-b61c-f5187a048df3" />
+
 
 View which group a user belongs to
 Navigation menu > Identity and security > Domains > Default (Current domain) > User management > 
 
 <img width="1348" height="505" alt="image" src="https://github.com/user-attachments/assets/94668aed-b771-4779-bf57-aeebbdfb97dd" />
 Click on groups and view group
-<img width="1129" height="485" alt="image" src="https://github.com/user-attachments/assets/e761e5ec-85e8-4a01-b137-67e139f058e3" />
+<img width="1366" height="521" alt="image" src="https://github.com/user-attachments/assets/cdc895f1-f132-43cb-9ae4-bff84a213bca" />
+
 
 
 
