@@ -10,6 +10,19 @@ github.com
 * Enter a mail id
 <img width="943" height="548" alt="image" src="https://github.com/user-attachments/assets/fa01e893-ee1a-4023-9ba3-3bac84df7426" />
 <img width="608" height="624" alt="image" src="https://github.com/user-attachments/assets/cd2c2c66-22cb-4f9f-95b8-c163ba634161" />
+##### Enter Your Details Manually
+
+Enter your email address.
+
+Create a strong password.
+
+Choose a unique username.
+
+Select your country or region.
+
+Set your email communication preferences.
+
+Click Create Account to proceed.
 
 
 
