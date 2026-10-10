@@ -22,4 +22,12 @@ A region can have multiple ADs.
 ## Graphical View
 <img width="281" height="157" alt="image" src="https://github.com/user-attachments/assets/278c3c9a-a58d-40ec-bf0d-818051d30ef2" />
 
+##  FD — Fault Domain
+A Fault Domain (FD) is a smaller grouping of hardware within an Availability Domain.
+
+It helps protect your applications from hardware failures and maintenance events.
+
+### Graphical View
+
+
 
