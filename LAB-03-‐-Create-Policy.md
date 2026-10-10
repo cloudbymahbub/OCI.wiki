@@ -15,37 +15,47 @@ Navigation menu > Identity & Security > Policies
 <img width="427" height="268" alt="image" src="https://github.com/user-attachments/assets/546ed8ca-1b2c-4a8b-9d1d-ba86bd071b8b" />
 
 Compartment level
-Providing the inspect policy to the hub-group for the hub_compartment
+Providing the inspect policy to the network_group for the hub_compartment
 Provide Name and Description and select hub_compartment from Compartment list
 
-<img width="720" height="243" alt="image" src="https://github.com/user-attachments/assets/713ef1b8-577c-4697-82ff-685cf6e52275" />
+<img width="1346" height="616" alt="image" src="https://github.com/user-attachments/assets/bfe1954e-fefd-4a41-9ffe-a48af13221a1" />
 
-<img width="1346" height="387" alt="image" src="https://github.com/user-attachments/assets/8e8e9457-c765-4682-83d2-955ed3b31fb8" />
-
-#### Providing the read policy to the St_practice12_group for the hub2_compartment
-First, I removed the inspect policy for the St_practice12_group because read is higher in the hierarchy, so it includes both inspect and read policies.
-
-Provide Name and Description and select hub2_compartment from Compartment list
-
-<img width="844" height="203" alt="image" src="https://github.com/user-attachments/assets/bed2ed22-66bf-4434-bc35-c0ee0a555916" />
-
-<img width="881" height="271" alt="image" src="https://github.com/user-attachments/assets/390eea93-a7a7-48e7-b3ba-402d34c00957" />
-
-##### Providing the use policy to the St_practice12_group for the hub2_compute_and_storage_compartment
-Provide Name and Description and select hub2_compute_and_storage_compartment from Compartment list
-<img width="615" height="203" alt="image" src="https://github.com/user-attachments/assets/248bdd7f-1d6c-4a30-9b6a-33fc9a3675da" />
-
-###### Providing the manage policy to the St_practice12_group for the hub2_compute_and_storage_compartment
-First, I removed the use policy for the St_practice12_group because manage is highest in the hierarchy, so it includes all inspect, read, and use policies.
-
-Provide Name and Description and select hub2_compute_and__storage_compartment from Compartment list
-
-<img width="737" height="205" alt="image" src="https://github.com/user-attachments/assets/f622d6c7-d777-48db-987b-24f1c095380a" />
-<img width="686" height="255" alt="image" src="https://github.com/user-attachments/assets/51ff1950-f270-467e-a2c9-9a3effd95d23" />
+<img width="1342" height="589" alt="image" src="https://github.com/user-attachments/assets/600f65dc-3d43-465e-b4d5-88c44ea5f99a" />
+<img width="1360" height="508" alt="image" src="https://github.com/user-attachments/assets/2acd4cc6-4197-49d0-a6ce-5de91411909e" />
 
 
 
+#### Providing the read policy to the network_group for the hub_compartment
+First, I removed the inspect policy for the network_group because read is higher in the hierarchy, so it includes both inspect and read policies.
+
+Provide Name and Description and select hub_compartment from Compartment list
+
+<img width="1344" height="612" alt="image" src="https://github.com/user-attachments/assets/3612a595-f8e4-41f6-9554-03b9a2fdf5a1" />
+
+<img width="1333" height="613" alt="image" src="https://github.com/user-attachments/assets/95472a5c-8a43-4fd0-a567-2576af41d531" />
+
+<img width="1366" height="600" alt="image" src="https://github.com/user-attachments/assets/226e497a-7c72-47cd-b82e-bdb7b2b913c8" />
+
+
+##### Providing the use policy to the network_group for the hub_compute_and_storage_compartment
+Provide Name and Description and select hub_compute_and_storage_compartment from Compartment list
+
+<img width="1348" height="615" alt="image" src="https://github.com/user-attachments/assets/c39c4a9b-eddd-4c78-bda2-441db767cef4" />
+
+<img width="1341" height="503" alt="image" src="https://github.com/user-attachments/assets/202c818f-f2cd-41a2-aaf8-7239652afa02" />
+
+<img width="1363" height="606" alt="image" src="https://github.com/user-attachments/assets/d1666524-8da9-466f-93e7-9c4078927c8f" />
 
 
 
 
+###### Providing the manage policy to the network_group for the hub_compute_and_storage_compartment
+First, I removed the use policy for the network_group because manage is highest in the hierarchy, so it includes all inspect, read, and use policies.
+
+Provide Name and Description and select hub_compute_and__storage_compartment from Compartment list
+
+<img width="1345" height="602" alt="image" src="https://github.com/user-attachments/assets/eda789e7-3165-4706-8368-674be9acbcd5" />
+
+<img width="1326" height="523" alt="image" src="https://github.com/user-attachments/assets/cdba76d2-b617-4c38-adb7-61fd751f053c" />
+
+<img width="1366" height="613" alt="image" src="https://github.com/user-attachments/assets/e0e35952-74c6-4bfa-afcf-1ff902ac1b7c" />
