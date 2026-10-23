@@ -142,6 +142,48 @@ fdisk /dev/sdb
 <img width="406" height="103" alt="image" src="https://github.com/user-attachments/assets/282366b4-3034-454c-bcf5-3692e2e482f5" />
 
 
+2. Create a Physical Volume (PV)
+
+* Create PV using pvcreate /dev/sdb1
+
+pvcreate /dev/sdb1
+
+<img width="456" height="58" alt="image" src="https://github.com/user-attachments/assets/27e2acb5-f21c-4d97-b4a0-e282cbc93d3d" />
+
+* Verify using pvdisplay /dev/sdb1
+
+pvdisplay /dev/sdb1
+
+<img width="529" height="226" alt="image" src="https://github.com/user-attachments/assets/7cc9f6ba-e9a2-43d2-b718-3b66f6b8202c" />
+
+3. Create a Volume Group (VG)
+
+* Create VG using vgcreate vg_01 /dev/sdb1
+
+vgcreate vg_01 /dev/sdb1
+
+<img width="473" height="61" alt="image" src="https://github.com/user-attachments/assets/b210a1ae-c7db-425c-8861-9e2829ebd57a" />
+
+* Verify VG creation using vgdisplay vg_01 which also display number of Physical Extent (PE)
+
+vgdisplay vg_01
+
+<img width="628" height="353" alt="image" src="https://github.com/user-attachments/assets/7a4b6551-cbaf-4d32-8835-63952ca57c3c" />
+
+4. Create a Logical Volume (LV) and then map this logical volume to our Volume Group (VG)
+
+* lvcreate -l 12799 -n lv_01 vg_01
+-l 12799: Specifies the size of the logical volume in Logical Extents (LE)
+-n lv_u01: The name flag
+
+
+
+
+
+
+
+
+
 
 
 
