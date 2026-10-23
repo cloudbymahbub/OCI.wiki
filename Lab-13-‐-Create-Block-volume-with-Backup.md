@@ -18,3 +18,89 @@ Navigation menu > Storage > Block Volumes
 
 <img width="756" height="327" alt="image" src="https://github.com/user-attachments/assets/14587ea6-a7d3-4eb3-ae49-d4c0b5af1eda" />
 
+* Select the same AD which is available in instancs
+
+<img width="740" height="197" alt="image" src="https://github.com/user-attachments/assets/31fbb397-319a-4594-ae32-99b5506ab4b9" />
+
+* Select the custom volume size which has range 50 GB to 32TB and based on the volume size performance will varries
+
+<img width="950" height="200" alt="image" src="https://github.com/user-attachments/assets/054467d1-c116-4244-86f1-4ab01436612d" />
+
+* Target Volume Performance: Measured in VPU (Volume Performance Units). Select a performance level from the VPU Type dropdown or enable Performance-Based Auto-Tune to automatically adjust performance between the default and maximum VPU levels.
+
+<img width="856" height="462" alt="image" src="https://github.com/user-attachments/assets/8355e461-37a9-44aa-bc34-032f8af2cde0" />
+
+* In the Backup Policies section, select the compartment and then choose a backup policy. Generally, Gold provides more frequent backups, while Bronze is suitable for testing and less critical data. Choose a policy based on your data protection needs.
+
+<img width="727" height="95" alt="image" src="https://github.com/user-attachments/assets/d4ef1fc3-165f-4ff6-99c4-6943c7fdf7e2" />
+
+1. Gold  : Take daily backup, Daily incremental backups at midnight. Retain 7 days. Weekly incremental backups. at midnight sunday. Retain 4 weeks. Monthly incremental backups. at midnight on the 1st of the month. Retain 12 months. Yearly incremental backups. During first part of january. Retain 5 years.
+
+<img width="1055" height="195" alt="image" src="https://github.com/user-attachments/assets/26cdc2ba-9599-4e33-a334-8f31e3e6c2cc" />
+
+2. Silver : Weekly incremental backups. at midnight sunday. Retain 4 weeks. Monthly incremental backups. at midnight on the 1st of the month. Retain 12 months. Yearly incremental backups. During first part of january. Retain 5 years.
+
+<img width="1016" height="205" alt="image" src="https://github.com/user-attachments/assets/3597e6c1-b6d7-4f83-83a4-7231685e3cf2" />
+
+3. Bronze : Monthly incremental backups. at midnight on the 1st of the month. Retain 12 months. Yearly incremental backups. During first part of january. Retain 5 year
+
+<img width="835" height="186" alt="image" src="https://github.com/user-attachments/assets/01125f4c-a4c9-4baf-b7b2-e2f09ec1b416" />
+
+
+* In the Cross-AD/Region Replication section, enable replication and select the target region, AD, replica name, and encryption settings. You need a compute instance in the target region/AD to access the replica. Replication helps with disaster recovery, migration, and business expansion. Cross-region replication requires access to the target region.
+
+<img width="994" height="262" alt="image" src="https://github.com/user-attachments/assets/8eebed0b-ee99-4cfa-9a37-b3758418b329" />
+
+<img width="862" height="158" alt="image" src="https://github.com/user-attachments/assets/6a32b068-5edc-4894-a98a-2bf8f174b065" />
+
+* In the Volume Encryption section, we generally choose Encrypt using Oracle-managed keys. However, we can select Encrypt using customer-managed keys if required by the client.
+
+<img width="852" height="275" alt="image" src="https://github.com/user-attachments/assets/4302120a-c420-4da9-9750-cf37228d4025" />
+
+* Then Click on Create Block Volume 
+
+<img width="476" height="84" alt="image" src="https://github.com/user-attachments/assets/d82c4035-733f-4492-b11f-4961a4e848aa" />
+
+### Attach Block Volume to an Instance in OCI
+
+Navigation menu > Storage > Block volumes
+
+<img width="1352" height="359" alt="image" src="https://github.com/user-attachments/assets/4d2dd27a-652c-4185-bdf6-e6ea006db871" />
+
+1. Click on block volume 
+
+<img width="1346" height="603" alt="image" src="https://github.com/user-attachments/assets/670da841-e6dc-4153-a158-3c77eefdf4b7" />
+
+2. On new page click on Attached instances
+
+<img width="1175" height="330" alt="image" src="https://github.com/user-attachments/assets/0508c957-851a-44c1-a234-dee79291ace2" />
+
+3. Select Attachment type
+* iSCSI: Requires manual setup but offers high performance. Supports Bare Metal and Virtual Machines.
+* Paravirtualized: Easy to set up and offers good performance. Supports Virtual Machines only.
+
+<img width="865" height="169" alt="image" src="https://github.com/user-attachments/assets/92cd405a-5b3c-44c6-a6f0-a45543f34f2c" />
+
+4. Select Select Access type
+
+<img width="949" height="158" alt="image" src="https://github.com/user-attachments/assets/4189e15a-92c2-45dd-877e-bd0175151542" />
+
+5. Select instance 
+
+<img width="1046" height="423" alt="image" src="https://github.com/user-attachments/assets/f7e12a22-ebab-42ca-94ae-3c6916f39867" />
+
+6. Click Attach and run the provided iSCSI commands on your instance to connect the block volume.
+
+<img width="272" height="45" alt="image" src="https://github.com/user-attachments/assets/b326737f-fa83-4e2b-9a8a-f14215c22469" />
+
+<img width="401" height="160" alt="image" src="https://github.com/user-attachments/assets/cec29a81-8051-4fd4-bdbb-ec0d15cfb612" />
+
+####  Attach Block Volume to an Instance via PuTTY
+
+* Open PuTTY and run the lsblk command to view all available storage devices attached to the server
+
+
+
+
+
+
