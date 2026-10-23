@@ -125,6 +125,24 @@ sda indicate that it is a disk inside which there are three partitions sda1, sda
 
 <img width="788" height="397" alt="image" src="https://github.com/user-attachments/assets/d1a3b3ac-7137-4468-9715-ba53587f14c5" />
 
+1. For create new partition
+sudo -su root
+
+fdisk /dev/sdb
+
+<img width="554" height="193" alt="image" src="https://github.com/user-attachments/assets/5dfdcfb9-4acc-43fa-81bb-a473c9a3b9fd" />
+
+<img width="447" height="584" alt="image" src="https://github.com/user-attachments/assets/e0938538-a11c-45ea-9573-4021bcc83d99" />
+
+
+* Type n and press Enter to create a new partition. Press Enter to accept all default values. Once you see the message Created a new partition, type w and press Enter to save the changes.
+
+<img width="688" height="244" alt="image" src="https://github.com/user-attachments/assets/bcee7c62-4e1b-4930-af8c-19c47f00ed27" />
+
+<img width="406" height="103" alt="image" src="https://github.com/user-attachments/assets/282366b4-3034-454c-bcf5-3692e2e482f5" />
+
+
+
 
 
 
