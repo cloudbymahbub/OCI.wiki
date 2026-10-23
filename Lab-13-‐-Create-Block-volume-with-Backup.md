@@ -170,11 +170,7 @@ vgdisplay vg_01
 
 <img width="628" height="353" alt="image" src="https://github.com/user-attachments/assets/7a4b6551-cbaf-4d32-8835-63952ca57c3c" />
 
-4. Create a Logical Volume (LV) and then map this logical volume to our Volume Group (VG)
 
-* lvcreate -l 12799 -n lv_01 vg_01
--l 12799: Specifies the size of the logical volume in Logical Extents (LE)
--n lv_u01: The name flag
 
 
 
