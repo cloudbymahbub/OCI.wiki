@@ -98,6 +98,36 @@ Navigation menu > Storage > Block volumes
 ####  Attach Block Volume to an Instance via PuTTY
 
 * Open PuTTY and run the lsblk command to view all available storage devices attached to the server
+sda indicate that it is a disk inside which there are three partitions sda1, sda2, and sda3
+
+<img width="663" height="406" alt="image" src="https://github.com/user-attachments/assets/3ee1f626-9f53-4e43-a161-1382933290b4" />
+
+* To attach or detach a volume, run the iSCSI commands in PuTTY. To view these commands, go to Attached Instances, click the three-dot menu next to your instance, and select iSCSI IPv4 Commands & Information.
+
+<img width="1175" height="307" alt="image" src="https://github.com/user-attachments/assets/a27a2ea3-cdc8-4a31-8af8-1b94d8a66029" />
+
+<img width="1170" height="305" alt="image" src="https://github.com/user-attachments/assets/aff37353-fc11-4347-9c4d-0389bbe21d94" />
+
+
+<img width="980" height="430" alt="image" src="https://github.com/user-attachments/assets/46479577-3a64-41c5-8fc9-8c77d342963e" />
+
+
+* To attach a new block volume to an instance copy iSCSI attach command and paste into terminal and hit enter
+
+<img width="1184" height="115" alt="image" src="https://github.com/user-attachments/assets/551a94ed-5bf9-4a86-a2e9-b534898d7be6" />
+
+* Verify attachment using lsblk command and also run df -h to check if it's mounted and you will see it's not mounted
+
+<img width="507" height="166" alt="image" src="https://github.com/user-attachments/assets/5a3d0d14-bad5-420c-91b3-2278f1874cf2" />
+
+<img width="642" height="213" alt="image" src="https://github.com/user-attachments/assets/bced8d8c-1f33-4377-a74c-9e6ffc1805e8" />
+
+
+<img width="788" height="397" alt="image" src="https://github.com/user-attachments/assets/d1a3b3ac-7137-4468-9715-ba53587f14c5" />
+
+
+
+
 
 
 
