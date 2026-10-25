@@ -170,6 +170,61 @@ vgdisplay vg_01
 
 <img width="628" height="353" alt="image" src="https://github.com/user-attachments/assets/7a4b6551-cbaf-4d32-8835-63952ca57c3c" />
 
+4. Create a Logical Volume (LV) and map it to our Volume Group (VG)
+
+lvcreate -l 12799 -n lv_01 vg_01
+
+* -l 12799: Specifies the size of the logical volume in Logical Extents (LE)
+* -n lv_01: The name flag
+<img width="442" height="39" alt="image" src="https://github.com/user-attachments/assets/4d7e7e6d-c603-4fd7-a707-f5f8f0cc7cb8" />
+
+* Here the number 12799 represent the number of Physical Extent (PE) in vg_01. Each extent is typically 4MB, so this coluld create a LV of approximately 49.99GB (12799 extents * 4MB per extent).
+* To check the size of created LV run lsblk
+
+<img width="527" height="181" alt="image" src="https://github.com/user-attachments/assets/17511950-8153-4a8f-85b4-59e10410f060" />
+
+* ls -l /dev/mapper/vg_01-lv_01
+<img width="626" height="42" alt="image" src="https://github.com/user-attachments/assets/ae85001c-a8d4-4682-84ce-58aaaceb703a" />
+
+* Logical volume is created inside our volume group.
+5. Format this LV using a file system
+
+mkfs.ext4 /dev/mapper/vg_01-lv_01
+
+<img width="648" height="220" alt="image" src="https://github.com/user-attachments/assets/e664ab27-1e87-46cd-832d-bc3f69a46ffe" />
+
+6. Create a directory and mount the ext4 file system LV
+
+mkdir /u01
+lsblk
+
+
+<img width="594" height="196" alt="image" src="https://github.com/user-attachments/assets/db9ffdef-9b8b-4eaa-a7e1-522e1bf63c22" />
+
+* mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+df -h
+
+<img width="629" height="227" alt="image" src="https://github.com/user-attachments/assets/579b6586-ad11-4857-809b-81865e0ba2a2" />
+
+Here we can see the LV is mounted at newly created mount point /01
+
+### Mounting Block Volumes Permanently
+
+It is important to permanently mount a volume in /etc/fstab or else after server reebot the temporarily mounted volume will be unmounted
+
+vi /etc/fstab
+
+<img width="973" height="726" alt="image" src="https://github.com/user-attachments/assets/4ac8b370-4843-41a8-b5e4-c59e4c9501d1" />
+
+
+* Here add /dev/mapper/vg_01-lv_01 /01 ext4 defaults,_netdev,nofail 0 2 after the last line of fstab file and to write & quit type :wq
+/dev/mapper/vg_u01-lv_01 /01 ext4 defaults,_netdev,nofail 0 2
+:wq
+
+* Use mount -a command (or mount --all) to mount all filesystems defined in the system's filesystem table (/etc/fstab) that are not already mounted. To verify reboot the server and use df -h command and see if the BV is automatically mounted or not.
+
+<img width="626" height="244" alt="image" src="https://github.com/user-attachments/assets/041474cc-3e88-4e79-ba38-b205afb9dc31" />
+
 
 
 
