@@ -2,7 +2,9 @@
 Cost Analysis in OCI is a tool under Cost Management that helps us view and track cloud spending through graphs and reports. We can filter costs by date, daily or monthly periods, cost or usage, forecast, service, compartment, region, and other options.
 
 `Navigation menu > Billing & Cost Management > Cost Management > Cost Analysis`
+
 1.
+
 <img width="989" height="326" alt="image" src="https://github.com/user-attachments/assets/7e8d29ef-3237-4f48-aa3e-9733e47a6ee5" />
 
 2. Select Start Date of the month
