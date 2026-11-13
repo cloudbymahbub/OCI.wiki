@@ -17,4 +17,5 @@ It is recommended to remove the Default Security List from the subnet after crea
 
 ## Select network compartment in compartment, select custom_SL-public_subnet-TCP-ICMP in Security List, and click Add Security List
 
-![Uploading image.png…]()
+<img width="1337" height="603" alt="image" src="https://github.com/user-attachments/assets/833ca561-1141-4a8e-b25a-b707ad3a7ec2" />
+
