@@ -13,3 +13,17 @@ When we use tar -cvf, it combines multiple files and directories into one archiv
 To compress the archive, we can use additional flags:
 - -z: Compresses the archive using gzip.
 - -j: Compresses the archive using bzip2.
+
+Flag Summary:
+
+-j: Process through bzip2
+-v: Verbose output (show progress)
+-f: Target file name follows immediately
+-c: Create archive
+-x: Extract archive
+-z: Process through gzip
+
+## Connect OCI Object Storage to Linux Compute Instance
+1. For installing OCI CLI first install python if not already installed (during installation, respond to the prompts for information)
+
+sudo dnf install python3
