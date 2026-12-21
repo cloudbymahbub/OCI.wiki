@@ -19,7 +19,8 @@ Your Public IP is assigned by your ISP. If you have a Dynamic IP, it may change 
 
 To find your Public IP, visit [What Is My IP Address](https://whatismyipaddress.com/?utm_source=chatgpt.com) and copy the IP address displayed on the website
 
-<img width="861" height="541" alt="image" src="https://github.com/user-attachments/assets/bb2b3c31-ed7e-441d-991e-0dc37b77ccea" />
+<img width="788" height="412" alt="image" src="https://github.com/user-attachments/assets/45c615c1-e499-4a13-8837-d14be8a889ac" />
+
 
 <img width="1124" height="324" alt="image" src="https://github.com/user-attachments/assets/be8851d1-8977-4217-93ea-80240a00809d" />
 
