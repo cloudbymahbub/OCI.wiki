@@ -24,18 +24,18 @@ To find your Public IP, visit [What Is My IP Address](https://whatismyipaddress.
 
 <img width="1124" height="324" alt="image" src="https://github.com/user-attachments/assets/be8851d1-8977-4217-93ea-80240a00809d" />
 
-<img width="1354" height="558" alt="image" src="https://github.com/user-attachments/assets/d4b0683f-44d6-40f5-bbdb-0c928d08ade3" />
+<img width="1003" height="379" alt="image" src="https://github.com/user-attachments/assets/94822b3f-0c73-47ef-9371-6c62ace391e7" />
+
 
 ### If you want to log in from multiple IPs you can do it simply by clicking Another Ingress Rule and add same rule for that IP
 
-<img width="1354" height="558" alt="image" src="https://github.com/user-attachments/assets/984ec648-4512-47b7-b7e4-8896ed23c2b8" />
+<img width="1353" height="579" alt="image" src="https://github.com/user-attachments/assets/2b96ecc1-7697-44e5-87bb-40edc7699cf1" />
 
-
-<img width="1145" height="393" alt="image" src="https://github.com/user-attachments/assets/a9023c45-761d-4239-b9f5-e34a03a75d25" />
 
 #### Now let's login 
 
-<img width="646" height="364" alt="image" src="https://github.com/user-attachments/assets/836ae1eb-e769-4039-954b-6c30dcd94e5d" />
+<img width="604" height="408" alt="image" src="https://github.com/user-attachments/assets/d7403f43-b789-41f3-bd8a-50c86124d340" />
+
 
 
 
