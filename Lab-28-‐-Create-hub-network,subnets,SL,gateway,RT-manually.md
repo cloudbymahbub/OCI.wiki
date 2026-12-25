@@ -170,6 +170,8 @@ Navigation
 
 4. After click on Edit select the correct route table name from drop down box and then save changes 
 
+Navigation menu > Networking > Virtual Cloud Networks > VCN (hub_vcn-manual) > Subnets > public_subnet > Actions > Edit
+
 <img width="1059" height="555" alt="image" src="https://github.com/user-attachments/assets/b41505d1-0734-4883-8654-bfee8cf20769" />
 
 <img width="1073" height="574" alt="image" src="https://github.com/user-attachments/assets/fb7a4b94-4040-427e-ae69-8223d147956e" />
@@ -183,6 +185,26 @@ Navigation
 2. after click on create gateway provide the gateway name and select the correct compartment 
 
 <img width="1335" height="545" alt="image" src="https://github.com/user-attachments/assets/e8a4132b-eb46-4c5e-8efa-d7bd102d7f89" />
+
+## Route Rule
+
+1. To create route rule nevigate
+VCN> select routing> add route rule
+
+<img width="1157" height="518" alt="image" src="https://github.com/user-attachments/assets/9b337fd1-a15f-45e3-8d5d-10bd19d4d4ff" />
+
+2. Click on add Route Rule and then select target type 
+
+<img width="1336" height="573" alt="image" src="https://github.com/user-attachments/assets/627a939d-8c19-4c8a-bdae-6db7899ee985" />
+
+3. Provide Destination CIDR Block as 0.0.0.0/0, select Compartment, and select Target Internet Gateway
+
+<img width="1331" height="566" alt="image" src="https://github.com/user-attachments/assets/33b902eb-e71d-4578-9301-1b90efbe2782" />
+
+<img width="1129" height="496" alt="image" src="https://github.com/user-attachments/assets/6baf3750-0837-4947-bd24-15e6299cf9fc" />
+
+<img width="903" height="558" alt="image" src="https://github.com/user-attachments/assets/e3f8961a-634c-4002-a1ff-62190e15bc68" />
+
 
 
 
